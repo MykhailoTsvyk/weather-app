@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+    --color-bodyGradient-500: linear-gradient(90deg,rgba(54, 149, 186, 1) 0%, rgba(113, 206, 222, 1) 50%, rgba(71, 209, 172, 1) 100%);
+}
